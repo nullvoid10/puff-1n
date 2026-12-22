@@ -1,0 +1,7 @@
+// Real-time frame timing on a visible-size canvas while the bot plays. usage: node tools/perf.mjs [seconds]
+import {chromium} from 'playwright-core';
+const b=await chromium.launch({channel:'chrome',headless:true,args:['--enable-unsafe-webgpu','--use-angle=metal','--enable-gpu','--ignore-gpu-blocklist','--disable-frame-rate-limit','--disable-gpu-vsync','--autoplay-policy=no-user-gesture-required']});const p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('http://localhost:'+(process.env.PORT||5190)+'/?nodyn');await p.waitForFunction(()=>window.__g?.ready,null,{timeout:120000});await p.waitForTimeout(1500);
+const r=await p.evaluate(async sec=>{const G=__g;G.auto();G.play(30,40);const out=[];let last=performance.now(),seg='',acc=[];const t0=last;const st={};while(performance.now()-t0<sec*1000&&G.state()==='run'){await new Promise(r=>requestAnimationFrame(r));const n=performance.now(),d=n-last;last=n;const t=G.P.seg?.tag||'-';(st[t]??=[]).push(d);G._dc=Math.max(G._dc||0,G.renderer.info.render.drawCalls);G._tr=Math.max(G._tr||0,G.renderer.info.render.triangles)}
+ for(const k in st){const a=st[k].sort((x,y)=>x-y);out.push(k+': avg '+(a.reduce((x,y)=>x+y,0)/a.length).toFixed(1)+'ms p95 '+a[Math.floor(a.length*.95)].toFixed(1)+' max '+a[a.length-1].toFixed(0)+' n'+a.length)}
+ return {out,dc:G._dc,tr:G._tr,time:G.P.s,mem:G.renderer.info.memory}},+(process.argv[2]||90));console.log(r.out.join('\n'));console.log('drawcalls',r.dc,'tris',r.tr,'s',r.time,JSON.stringify(r.mem));await b.close();

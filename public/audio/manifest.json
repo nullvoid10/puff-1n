@@ -1,0 +1,411 @@
+{
+ "music": {
+  "file": "music.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 99.029093,
+  "gain": 0.55,
+  "group": "music",
+  "duration": 98.909,
+  "notes": "165 BPM, 68 bars, bright surf/chiptune-rock. First 12 s is a drum intro."
+ },
+ "music_alt": {
+  "file": "music_alt.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 85.834286,
+  "gain": 0.5,
+  "group": "music",
+  "duration": 85.714,
+  "notes": "140 BPM, 50 bars, D major, dense and driving throughout."
+ },
+ "amb_ocean": {
+  "file": "amb_ocean.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 46.12,
+  "gain": 0.35,
+  "group": "amb",
+  "duration": 46.0,
+  "notes": "Bright surf, stereo."
+ },
+ "amb_wind_birds": {
+  "file": "amb_wind_birds.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 37.12,
+  "gain": 0.3,
+  "group": "amb",
+  "duration": 37.0,
+  "notes": "Grass breeze with distant gulls, stereo."
+ },
+ "wind_speed": {
+  "file": "wind_speed.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 7.62,
+  "gain": 0.5,
+  "group": "sfx",
+  "duration": 7.5,
+  "notes": "Fade gain and playbackRate (0.8-1.4) with speed."
+ },
+ "motor_loop": {
+  "file": "motor_loop.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 4.139773,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 4.02,
+  "notes": "Tonal (~140 Hz harmonics) with tread clatter; pitch 0.6-2.0."
+ },
+ "boost_loop": {
+  "file": "boost_loop.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 5.62,
+  "gain": 0.5,
+  "group": "sfx",
+  "duration": 5.5,
+  "notes": "Plasma jet; layer over motor_loop."
+ },
+ "grind_loop": {
+  "file": "grind_loop.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 5.62,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 5.5,
+  "notes": "Rail grind: steel grinding, brushing and spark crackle."
+ },
+ "drift_loop": {
+  "file": "drift_loop.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 4.12,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 4.0,
+  "notes": "Rubber/metal skid."
+ },
+ "waterfall_loop": {
+  "file": "waterfall_loop.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 12.12,
+  "gain": 0.4,
+  "group": "amb",
+  "duration": 12.0,
+  "notes": "Positional; mono."
+ },
+ "drone_hum": {
+  "file": "drone_hum.mp3",
+  "loop": true,
+  "loopStart": 0.12,
+  "loopEnd": 2.072177,
+  "gain": 0.35,
+  "group": "sfx",
+  "duration": 1.952,
+  "notes": "Small rotor hum for enemy drones; mono, positional."
+ },
+ "nut_01": {
+  "file": "nut_01.mp3",
+  "loop": false,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 0.601,
+  "notes": "1480 Hz; B major pentatonic step 1 (matches music key estimate)."
+ },
+ "nut_02": {
+  "file": "nut_02.mp3",
+  "loop": false,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 0.601,
+  "notes": "1661 Hz; B major pentatonic step 2 (matches music key estimate)."
+ },
+ "nut_03": {
+  "file": "nut_03.mp3",
+  "loop": false,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 0.601,
+  "notes": "1976 Hz; B major pentatonic step 3 (matches music key estimate)."
+ },
+ "nut_04": {
+  "file": "nut_04.mp3",
+  "loop": false,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 0.601,
+  "notes": "2218 Hz; B major pentatonic step 4 (matches music key estimate)."
+ },
+ "nut_05": {
+  "file": "nut_05.mp3",
+  "loop": false,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 0.601,
+  "notes": "2489 Hz; B major pentatonic step 5 (matches music key estimate)."
+ },
+ "jump": {
+  "file": "jump.mp3",
+  "loop": false,
+  "gain": 0.45,
+  "group": "sfx",
+  "duration": 0.357
+ },
+ "doublejump": {
+  "file": "doublejump.mp3",
+  "loop": false,
+  "gain": 0.45,
+  "group": "sfx",
+  "duration": 0.451
+ },
+ "homing_lock": {
+  "file": "homing_lock.mp3",
+  "loop": false,
+  "gain": 0.3,
+  "group": "sfx",
+  "duration": 0.161
+ },
+ "homing_dash": {
+  "file": "homing_dash.mp3",
+  "loop": false,
+  "gain": 0.5,
+  "group": "sfx",
+  "duration": 0.501
+ },
+ "hit_enemy": {
+  "file": "hit_enemy.mp3",
+  "loop": false,
+  "gain": 0.6,
+  "group": "sfx",
+  "duration": 0.901
+ },
+ "boost_start": {
+  "file": "boost_start.mp3",
+  "loop": false,
+  "gain": 0.7,
+  "group": "sfx",
+  "duration": 1.501
+ },
+ "boost_empty": {
+  "file": "boost_empty.mp3",
+  "loop": false,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 0.501
+ },
+ "boost_pad": {
+  "file": "boost_pad.mp3",
+  "loop": false,
+  "gain": 0.55,
+  "group": "sfx",
+  "duration": 0.751
+ },
+ "spring": {
+  "file": "spring.mp3",
+  "loop": false,
+  "gain": 0.55,
+  "group": "sfx",
+  "duration": 0.901
+ },
+ "land_soft": {
+  "file": "land_soft.mp3",
+  "loop": false,
+  "gain": 0.4,
+  "group": "sfx",
+  "duration": 0.301
+ },
+ "land_hard": {
+  "file": "land_hard.mp3",
+  "loop": false,
+  "gain": 0.65,
+  "group": "sfx",
+  "duration": 0.701
+ },
+ "rail_on": {
+  "file": "rail_on.mp3",
+  "loop": false,
+  "gain": 0.55,
+  "group": "sfx",
+  "duration": 0.701
+ },
+ "rail_switch": {
+  "file": "rail_switch.mp3",
+  "loop": false,
+  "gain": 0.5,
+  "group": "sfx",
+  "duration": 0.501
+ },
+ "crate_break": {
+  "file": "crate_break.mp3",
+  "loop": false,
+  "gain": 0.55,
+  "group": "sfx",
+  "duration": 0.901
+ },
+ "trick_01": {
+  "file": "trick_01.mp3",
+  "loop": false,
+  "gain": 0.45,
+  "group": "sfx",
+  "duration": 0.809,
+  "notes": "Combo level 1."
+ },
+ "trick_02": {
+  "file": "trick_02.mp3",
+  "loop": false,
+  "gain": 0.45,
+  "group": "sfx",
+  "duration": 0.951,
+  "notes": "Combo level 2."
+ },
+ "trick_03": {
+  "file": "trick_03.mp3",
+  "loop": false,
+  "gain": 0.45,
+  "group": "sfx",
+  "duration": 0.753,
+  "notes": "Combo level 3."
+ },
+ "checkpoint": {
+  "file": "checkpoint.mp3",
+  "loop": false,
+  "gain": 0.55,
+  "group": "sfx",
+  "duration": 1.701
+ },
+ "lose_nuts": {
+  "file": "lose_nuts.mp3",
+  "loop": false,
+  "gain": 0.6,
+  "group": "sfx",
+  "duration": 1.601
+ },
+ "hurt": {
+  "file": "hurt.mp3",
+  "loop": false,
+  "gain": 0.6,
+  "group": "sfx",
+  "duration": 0.601
+ },
+ "splash": {
+  "file": "splash.mp3",
+  "loop": false,
+  "gain": 0.6,
+  "group": "sfx",
+  "duration": 2.401
+ },
+ "respawn": {
+  "file": "respawn.mp3",
+  "loop": false,
+  "gain": 0.5,
+  "group": "sfx",
+  "duration": 1.501
+ },
+ "count_beep": {
+  "file": "count_beep.mp3",
+  "loop": false,
+  "gain": 0.5,
+  "group": "sfx",
+  "duration": 0.281
+ },
+ "count_go": {
+  "file": "count_go.mp3",
+  "loop": false,
+  "gain": 0.6,
+  "group": "sfx",
+  "duration": 0.901
+ },
+ "goal_fanfare": {
+  "file": "goal_fanfare.mp3",
+  "loop": false,
+  "gain": 0.75,
+  "group": "sfx",
+  "duration": 4.201,
+  "notes": "Short brass-style victory stinger."
+ },
+ "rocket_launch": {
+  "file": "rocket_launch.mp3",
+  "loop": false,
+  "gain": 0.8,
+  "group": "sfx",
+  "duration": 10.501,
+  "notes": "Ignition, long roar, fade-out."
+ },
+ "ui_move": {
+  "file": "ui_move.mp3",
+  "loop": false,
+  "gain": 0.25,
+  "group": "sfx",
+  "duration": 0.101
+ },
+ "ui_select": {
+  "file": "ui_select.mp3",
+  "loop": false,
+  "gain": 0.35,
+  "group": "sfx",
+  "duration": 0.501
+ },
+ "chirp_happy": {
+  "file": "chirp_happy.mp3",
+  "loop": false,
+  "gain": 0.5,
+  "group": "voice",
+  "duration": 0.621
+ },
+ "chirp_wow": {
+  "file": "chirp_wow.mp3",
+  "loop": false,
+  "gain": 0.55,
+  "group": "voice",
+  "duration": 0.931
+ },
+ "chirp_ouch": {
+  "file": "chirp_ouch.mp3",
+  "loop": false,
+  "gain": 0.55,
+  "group": "voice",
+  "duration": 0.601
+ },
+ "chirp_go": {
+  "file": "chirp_go.mp3",
+  "loop": false,
+  "gain": 0.55,
+  "group": "voice",
+  "duration": 0.631
+ },
+ "chirp_idle_01": {
+  "file": "chirp_idle_01.mp3",
+  "loop": false,
+  "gain": 0.35,
+  "group": "voice",
+  "duration": 0.751
+ },
+ "chirp_idle_02": {
+  "file": "chirp_idle_02.mp3",
+  "loop": false,
+  "gain": 0.35,
+  "group": "voice",
+  "duration": 0.701
+ },
+ "gull_01": {
+  "file": "gull_01.mp3",
+  "loop": false,
+  "gain": 0.35,
+  "group": "amb",
+  "duration": 1.341,
+  "notes": "Single two-tone call; vary playbackRate 0.9-1.1."
+ },
+ "gull_02": {
+  "file": "gull_02.mp3",
+  "loop": false,
+  "gain": 0.35,
+  "group": "amb",
+  "duration": 2.801,
+  "notes": "Longer descending laugh-call."
+ }
+}
